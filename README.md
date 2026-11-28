@@ -1,8 +1,12 @@
 # Fakeflix — Landing page in JavaScript vanilla
 
-Landing page responsive ispirata all'esperienza di una piattaforma streaming e dedicata a Stranger Things. Il progetto è stato realizzato senza framework per consolidare HTML, CSS e JavaScript nativo.
+## English overview
 
-[Prova la demo in locale](#avvio-in-locale)
+A responsive, streaming-themed frontend built with HTML, CSS, and vanilla JavaScript. It demonstrates DOM rendering, event handling, season and episode browsing, and client-side form validation.
+
+[Run the demo locally](#avvio-in-locale)
+
+Landing page responsive ispirata all'esperienza di una piattaforma streaming e dedicata a Stranger Things. Il progetto è stato realizzato senza framework per consolidare HTML, CSS e JavaScript nativo.
 
 ## Stato e ruolo
 
