@@ -2,7 +2,7 @@
 
 Landing page responsive ispirata all'esperienza di una piattaforma streaming e dedicata a Stranger Things. Il progetto è stato realizzato senza framework per consolidare HTML, CSS e JavaScript nativo.
 
-[Demo online](https://fakeflix-lemon-six.vercel.app/)
+[Prova la demo in locale](#avvio-in-locale)
 
 ## Stato e ruolo
 
